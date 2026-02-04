@@ -1,6 +1,6 @@
 # datafun-04-notebooks
 
-<!-- TODO: update the GitHub account name to match YOUR GitHub account name -->
+<!-- : update the GitHub account name to match YOUR GitHub account name -->
 
 [![Docs Deploy](https://github.com/denisecase/datafun-04-notebooks/actions/workflows/deploy-mkdocs.yml/badge.svg?branch=main)](https://github.com/denisecase/datafun-04-notebooks/actions/workflows/deploy-mkdocs.yml)
 [![CI](https://github.com/denisecase/datafun-04-notebooks/actions/workflows/ci-basic-mkdocs.yml/badge.svg?branch=main)](https://github.com/denisecase/datafun-04-notebooks/actions/workflows/ci-basic-mkdocs.yml)
@@ -36,7 +36,7 @@ Follow the detailed instructions at:
 
 ## 02: Set Up Project (Once Per Project)
 
-1. Get Repository: Sign in to GitHub, open this repository in your browser, and click **Copy this template** to get a copy in **YOURACCOUNT**.
+1. Get Repository: Sign in to GitHub, open this repository in your browser, and click **Copy this template** to get a copy in https://github.com/chaupalma81-commits/data-04-notebooks.
 
 2. Configure Repository Settings:
    - Select your repository **Settings** (the gear icon way on the right).
@@ -47,7 +47,7 @@ Follow the detailed instructions at:
 3. Clone to local: Open a **machine terminal** in your **`Repos`** folder and clone your new repo.
 
   ```shell
-  git clone https://github.com/YOURACCOUNT/datafun-04-notebooks
+  git clone https://github.com/chaupalma81-commits/data-04-notebooks
   ```
 
 4. Open project in VS Code: Change directory into the repo and open the project in VS Code by running `code .` ("code dot"):
